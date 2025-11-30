@@ -1,0 +1,170 @@
+/* FONDO DEGRADADO ANIMADO */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #d9d8ee;
+  background-size: 300% 300%;
+  animation: bgAnimation 15s ease infinite;
+  min-height: 100vh;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.app-container {
+  width: 100%;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* FILA DE TARJETAS */
+.cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* CARD BASE */
+.card {
+  flex: 0 1 320px;   /* ancho base igual para todas */
+  max-width: 320px;  /* no permite que crezca más */
+  min-height: 400px; /* altura uniforme */
+  padding: 25px 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* CARD TIPOS */
+.card-clinica {
+  border-left: 6px solid #3b82f6;  /* azul intenso */
+  background: #e0f2fe;              /* azul claro */
+}
+
+.card-medico {
+  border-left: 6px solid #10b981;  /* verde intenso */
+  background: #d1fae5;              /* verde claro */
+}
+
+.card-paciente {
+  border-left: 6px solid #f59e0b;  /* naranja intenso */
+  background: #fff7ed;              /* naranja claro */
+}
+
+/* TITULOS */
+h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+h3 {
+  text-align: center;
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 8px rgba(59,130,246,0.3);
+}
+
+/* BOTÓN */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(45deg, #3b82f6, #60a5fa);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: rgba(243, 232, 255, 0.9);
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: translateX(5px);
+}
+
+li strong {
+  color: #4f46e5;
+  font-size: 16px;
+}
+
+li span {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bgAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 960px) {
+  .card {
+    flex: 1 1 45%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .card {
+    flex: 1 1 100%;
+  }
+}
