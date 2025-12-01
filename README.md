@@ -46,11 +46,17 @@ const agregarPaciente = async (e) => {
 
 4. Ejecucuión del Proyecto 
 
-A. Clonar el repositorio: 
+A. Clonar el repositorio: https://github.com/renteria08P/Reto_Gestion_Clinicas_Daniela.git
 B. Instalar dependencias: npm install
 C. Ejecutar el proyecto:npm run dev
 
 -----------------------------------------------------
+
+6. Vídeo Explicativo
+
+link: https://drive.google.com/file/d/1pL-0ONZwmMDeficYI2MQX8JqddXRaOwC/view?usp=sharing
+
+------------------------------------------------------
 
 5. Autor
 Daniela Paredes Rentería
